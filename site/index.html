@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CCTiers – Allowed Mods</title>
+  <meta name="description" content="Check which Minecraft mods are allowed or banned in CCTiers testing.">
+  <meta name="theme-color" content="#121722">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#/">
+        <img src="assets/logo.svg" alt="" width="34" height="34">
+        <span>CCTiers</span>
+      </a>
+      <nav aria-label="Mod lists">
+        <a href="#/" data-route="all">All mods</a>
+        <a href="#/allowed" data-route="allowed">Allowed Mods</a>
+        <a href="#/banned" data-route="banned">Banned Mods</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript><p class="notice">CCTiers needs JavaScript to show the mod list.</p></noscript>
+  </main>
+
+  <footer class="wrap footer">
+    <p>CCTiers is not affiliated with Mojang, Microsoft or Modrinth.</p>
+    <a href="#/admin">Staff sign in</a>
+  </footer>
+
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
